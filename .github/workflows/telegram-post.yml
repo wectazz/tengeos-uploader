@@ -80,7 +80,7 @@ jobs:
             <ol>
               <li>FOD, SOFOD, AOD, Single Tap fixed</li>
               <li>MiCam not included, use <a href="https://t.me/DuchampROM_screenshots/479">this gcam + cfg</a> (dont enable 50 mp)</li>
-              <li>Use <a href="https://github.com/kev1nweng/NothingKit">NothingKit</a> and LSPosed if you want blur across system</li>
+              <li>Use <a href="https://github.com/kev1nweng/NothingKit">Nothing Kit</a> and LSPosed if you want blur across system</li>
               <li>Pre-rooted with GKI SukiSU Nova (susfs v2.4.0)</li>
             </ol>
           </details>
