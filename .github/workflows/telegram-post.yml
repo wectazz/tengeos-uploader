@@ -18,9 +18,9 @@ jobs:
           set -euo pipefail
 
           HTML=$(cat <<EOF
-          #duchamp #port #a17 #hyperos #fenrir
-          <img src="https://i.ibb.co/GvtW8bTQ/Frame-2-1.png" />
-          <h1>FluidOS 4.0.5.0 China | FENRIR / NON-FENRIR | Port | Android 17</h1>
+          #duchamp #port #a17 #nothingos
+          <img src="https://i.postimg.cc/fyb03Jgv/Frame-4.png" />
+          <h1>NothingOS 5.0 | Port | Android 17</h1>
           <table bordered>
             <tr>
               <th colspan="2" align="center">Device</th>
@@ -41,19 +41,19 @@ jobs:
                 <th colspan="2" align="center">Build information</th>
               </tr>
               <tr>
-                <td>OS Version</td><td>FluidOS 4.0.5.0.XPTCNXM</td>
+                <td>OS Version</td><td>NothingOS 5.0</td>
               </tr>
               <tr>
-                <td>Base Port</td><td>Xiaomi 17T</td>
+                <td>Base Port</td><td>Nothing Phone 2a</td>
               </tr>
               <tr>
                 <td>Android</td><td>17</td>
               </tr>
               <tr>
-                <td>Build Type</td><td>Fenrir / Non-Fenrir</td>
+                <td>Build Type</td><td>Non-Fenrir</td>
               </tr>
               <tr>
-                <td>Flashing Type</td><td>Hybrid (recovery/fastboot)</td>
+                <td>Flashing Type</td><td>Fastboot only</td>
               </tr>
             </table>
           </details>
@@ -64,37 +64,29 @@ jobs:
                 <th colspan="2" align="center">Download</th>
               </tr>
               <tr>
-                <td align="center"><a href="https://pixeldrain.com/u/qT9rQYNK">Fenrir (Pixeldrain)</a></td>
-                <td align="center"><a href="https://pixeldrain.com/u/4ZBjjMHG">Non-Fenrir (Pixeldrain)</a></td>
-              </tr>
-              <tr>
-                <td align="center"><a href="https://gofile.io/d/ig9ur94a">Fenrir (Gofile)</a></td>
-                <td align="center"><a href="https://gofile.io/d/3nX4jktp">Non-Fenrir (Gofile)</a></td>
+                <td align="center"><a href="https://pixeldrain.com/u/pzjcFmoP">Download</a></td>
+                <td align="center"><a href="https://gofile.io/d/GjxXHFIp">Mirror</a></td>
               </tr>
             </table>
             <ol>
               <li><a href="https://telegra.ph/How-to-flash-11-25">How to flash</a></li>
-              <li><a href="https://telegra.ph/Changelog-11-25-7">Changelog</a></li>
-              <li><a href="https://t.me/DuchampROM_screenshots/410">Screenshots</a></li>
+              <li><a href="https://telegra.ph/Changelog-12-03-9">Changelog</a></li>
+              <li><a href="https://t.me/DuchampROM_screenshots/453">Screenshots</a></li>
               <li><a href="https://telegra.ph/Credits-11-25-17">Credits</a></li>
             </ol>
           </details>
           <details>
             <summary><code>Notes</code></summary>
             <ol>
-              <li><u>CLEAN FLASH ONLY FOR FENRIR!</u></li>
-              <li>Fullscreen aod fixed</li>
-              <li>To Reduce cpu clamping and cpusets, use <a href="https://t.me/DuchampROM_screenshots/343">this</a></li>
-              <li>Use <a href="https://t.me/DuchampROM_screenshots/449">this</a> guide to get strong on fenrir (cuz ports problem)</li>
-              <li>Use <a href="https://t.me/DuchampROM_screenshots/448">this</a> guide to get strong on non-fenrir</li>
-              <li>CTS + Gemini on power button added</li>
-              <li>Both builds pre-rooted with GKI BakaSU (susfs v2.4.0)</li>
+              <li>FOD, Sofod, AOD fixed</li>
+              <li>MiCam not included, use <a href="https://t.me/DuchampROM_screenshots/479">this gcam + cfg</a> (dont enable 50 mp)</li>
+              <li>Pre-rooted with GKI SukiSU Nova (susfs v2.4.0)</li>
             </ol>
           </details>
           <details>
             <summary><code>Bugs</code></summary>
             <ol>
-              <li>Nothing</li>
+              <li>AutoBrightness</li>
             </ol>
           </details>
           EOF
@@ -107,7 +99,7 @@ jobs:
               chat_id: $chat_id,
               link_preview_options: {
                 is_disabled: false,
-                url: "https://i.ibb.co/GvtW8bTQ/Frame-2-1.png",
+                url: "https://i.postimg.cc/fyb03Jgv/Frame-4.png",
                 prefer_large_media: true
               },
               rich_message: {
