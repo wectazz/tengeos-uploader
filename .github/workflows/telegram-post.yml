@@ -32,7 +32,7 @@ jobs:
               <td>Codename</td><td>Duchamp</td>
             </tr>
           </table>
-          Released: 25/11/2026<br>
+          Released: 04/12/2026<br>
           Maintainer: @wectazz
           <details>
             <summary><code>About ROM</code></summary>
@@ -78,7 +78,7 @@ jobs:
           <details>
             <summary><code>Notes</code></summary>
             <ol>
-              <li>FOD, Sofod, AOD fixed</li>
+              <li>FOD, SOFOD, AOD, Single Tap fixed</li>
               <li>MiCam not included, use <a href="https://t.me/DuchampROM_screenshots/479">this gcam + cfg</a> (dont enable 50 mp)</li>
               <li>Pre-rooted with GKI SukiSU Nova (susfs v2.4.0)</li>
             </ol>
